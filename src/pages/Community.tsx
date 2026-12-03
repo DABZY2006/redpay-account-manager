@@ -4,11 +4,11 @@ const Community = () => {
   const navigate = useNavigate();
 
   const joinWhatsApp = () => {
-    window.open("https://chat.whatsapp.com/CbgASDoMjcYGq0PpG1WJ9h", "_blank");
+    window.open("https://chat.whatsapp.com/Ke9qyfTN5u57fJJJ6chZ7t?s=cl&p=i&iam=2", "_blank");
   };
 
   const joinTelegram = () => {
-    window.open("https://t.me/+mC3KerwdSrY1M2I0", "_blank");
+    window.open("https://t.me/wredpay", "_blank");
   };
 
   return (
